@@ -1,3 +1,3 @@
-Welcome to the pluto_drone wiki!
+Welcome to the eyantra_drone wiki!
 
-Please refer the ros wiki: [Here](http://wiki.ros.org/pluto_drone)
+Please refer the ros wiki: [Here](http://wiki.ros.org/eyantra_drone)
